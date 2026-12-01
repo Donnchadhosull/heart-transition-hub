@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img">
+<title>Typical heart beside a heart with Ebstein anomaly</title>
+<rect width="800" height="440" fill="#ffffff"/>
+<text x="200" y="26" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#0b2a4a" text-anchor="middle">Typical heart</text>
+<text x="600" y="26" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#0b2a4a" text-anchor="middle">Ebstein anomaly</text>
+<path d="M105 66 Q200 34 295 66 Q352 110 334 205 Q306 300 200 346 Q94 300 66 205 Q48 110 105 66Z" fill="#efb1a8" stroke="#c97a70" stroke-width="2"/>
+<path d="M96 96 Q140 74 188 84 L188 200 L102 200 Q84 150 96 96Z" fill="#5b8ed6"/>
+<path d="M102 212 L188 212 L188 322 Q130 300 110 262 Q100 240 102 212Z" fill="#5b8ed6" opacity="0.8"/>
+<path d="M212 84 Q262 74 304 96 Q316 150 298 192 L212 192Z" fill="#d9605a"/>
+<path d="M212 208 L298 208 Q306 262 268 300 Q236 326 212 330Z" fill="#d9605a" opacity="0.85"/>
+<path d="M102 206 q22 14 40 6 M188 206 q-22 14 -40 6" fill="none" stroke="#8a6a1f" stroke-width="5" stroke-linecap="round"/>
+<path d="M102 206 q22 14 40 6 M188 206 q-22 14 -40 6" fill="none" stroke="#fff4d6" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M212 200 q22 14 40 6 M298 200 q-22 14 -40 6" fill="none" stroke="#8a6a1f" stroke-width="5" stroke-linecap="round"/>
+<path d="M212 200 q22 14 40 6 M298 200 q-22 14 -40 6" fill="none" stroke="#fff4d6" stroke-width="2.5" stroke-linecap="round"/>
+<text x="142" y="146" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">RA</text>
+<text x="150" y="275.0" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">RV</text>
+<text x="258" y="146" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">LA</text>
+<text x="254" y="266" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">LV</text>
+<path d="M505 66 Q600 34 695 66 Q752 110 734 205 Q706 300 600 346 Q494 300 466 205 Q448 110 505 66Z" fill="#efb1a8" stroke="#c97a70" stroke-width="2"/>
+<path d="M496 96 Q540 74 588 84 L588 262 L502 262 Q484 150 496 96Z" fill="#5b8ed6"/>
+<path d="M502 274 L588 274 L588 322 Q530 300 510 262 Q500 240 502 274Z" fill="#5b8ed6" opacity="0.8"/>
+<path d="M612 84 Q662 74 704 96 Q716 150 698 192 L612 192Z" fill="#d9605a"/>
+<path d="M612 208 L698 208 Q706 262 668 300 Q636 326 612 330Z" fill="#d9605a" opacity="0.85"/>
+<path d="M502 268 q22 14 40 6 M588 268 q-22 14 -40 6" fill="none" stroke="#8a6a1f" stroke-width="5" stroke-linecap="round"/>
+<path d="M502 268 q22 14 40 6 M588 268 q-22 14 -40 6" fill="none" stroke="#fff4d6" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M612 200 q22 14 40 6 M698 200 q-22 14 -40 6" fill="none" stroke="#8a6a1f" stroke-width="5" stroke-linecap="round"/>
+<path d="M612 200 q22 14 40 6 M698 200 q-22 14 -40 6" fill="none" stroke="#fff4d6" stroke-width="2.5" stroke-linecap="round"/>
+<text x="542" y="146" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">RA</text>
+<text x="550" y="306.0" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">RV</text>
+<text x="658" y="146" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">LA</text>
+<text x="654" y="266" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">LV</text>
+<path d="M566 296 C 580 256, 578 214, 566 180" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 9"/>
+<path d="M558 190 l8 -14 l8 14" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="18" y1="372" x2="122" y2="212" stroke="#0b2a4a" stroke-width="1.4"/><circle cx="122" cy="212" r="3" fill="#0b2a4a"/><text x="18" y="390" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#0b2a4a" text-anchor="start">Tricuspid valve</text>
+<line x1="418" y1="372" x2="522" y2="274" stroke="#0b2a4a" stroke-width="1.4"/><circle cx="522" cy="274" r="3" fill="#0b2a4a"/><text x="418" y="390" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#0b2a4a" text-anchor="start">Tricuspid valve sits lower and can leak</text>
+<text x="418" y="410" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#55636f" text-anchor="start">The right top chamber (RA) is larger, and the right</text>
+<text x="418" y="426" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#55636f" text-anchor="start">pumping chamber (RV) is smaller.</text>
+<text x="18" y="410" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#55636f" text-anchor="start">RA, LA: top chambers.</text>
+<text x="18" y="426" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#55636f" text-anchor="start">RV, LV: pumping chambers.</text>
+</svg>

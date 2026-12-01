@@ -28,11 +28,11 @@ Each item below names the file to open. Tick it off when a named reviewer has si
 - [ ] **Which screener by age.** Patients under 18 get the PHQ-A; 18 and over get the PHQ-9.
   The cut-off is `adolescentUnder` in `content/en/checkin.js`. The PHQ-A is validated for
   ages 11 to 17, so a patient who says they are younger than 11 still gets it. Confirm.
-- [ ] **PHQ-A licence.** The American Psychiatric Association's adaptation is reported to
-  say the PHQ-A is in the public domain, but that document could not be opened and the NIMH
-  copy carries no permission statement. Confirm the right to reproduce it before launch.
-- [ ] **PHQ-A wording** was copied word for word from the NIMH copy. Check it against the
-  form your clinic uses; several slightly different PHQ-A forms are in circulation.
+- [x] **PHQ-A licence.** (Checked 30 November 2026: the APA's DSM-5-TR adaptation states the
+  PHQ-A "is in the public domain and can be used without permission".)
+- [x] **PHQ-A wording** (re-checked against the NIMH copy on 30 November 2026). It matches.
+  Several slightly different PHQ-A forms are in circulation, so it may differ from the one
+  your clinic uses.
 - [ ] **Parts of the PHQ-A form left out.** Question 10 (felt depressed or sad most days in
   the past year; not scored) and the extra suicide-risk questions that some versions add
   (thoughts of ending your life in the past month, lifetime attempt, or the ASQ questions)
@@ -44,12 +44,13 @@ Each item below names the file to open. Tick it off when a named reviewer has si
   adolescents.
 - [ ] **Result messages.** Plain-language text shown for each band, including the urgency of
   the advice ("this week", "today"). `content/en/checkin.js` → `bands`
-- [ ] **PHQ-9 wording** was written from memory and must match the official form word for
-  word. Check against phqscreeners.com. `content/en/checkin.js` → `instruments.phq9`
+- [x] **PHQ-9 wording** checked word for word against PHQ-9_English.pdf from phqscreeners.com
+  on 30 November 2026: it matches. `content/en/checkin.js` → `instruments.phq9`
 - [ ] **How often to repeat.** The tool does not tell patients how often to check in. Decide
   on a cadence, or leave it open.
-- [ ] **GAD-7 wording** was written from memory and must match the official form word for
-  word. Check against phqscreeners.com. `content/en/checkin.js` → `instruments.gad7`
+- [x] **GAD-7 wording** checked word for word against GAD-7_English.pdf from phqscreeners.com
+  on 30 November 2026. Two small differences were corrected, and the "how difficult" question
+  was removed because the official GAD-7 form does not have one. `content/en/checkin.js` → `instruments.gad7`
 - [ ] **GAD-7 ranges** 0–4, 5–9, 10–14, 15–21 are from Spitzer et al. 2006 (adults). Crisis
   resources are shown first at 15 or more. Confirm both for adolescents.
 
@@ -126,6 +127,15 @@ Written from general knowledge and kept general on purpose. `content/en/living.j
 - [ ] **Lesion list.** Decide what is missing (for example truncus arteriosus, ccTGA, TAPVR,
   pulmonary atresia, Marfan and other aortopathies, cardiomyopathy).
 - [ ] **"Most people need heart check-ups for life"** statement. `passport.js` → `lifelong`
+- [ ] **Heart pictures (added in 0.3.1).** Check each drawing on "Heart conditions explained"
+  matches its condition, and that its alt text and caption are accurate. In particular:
+  the single ventricle entry uses a CDC drawing of HLHS before surgery (not a Fontan); the
+  tetralogy caption explains the numbers 1 to 4. The Ebstein anomaly and bicuspid valve
+  pictures are simplified schematics drawn for this site (`tools/make_heart_diagrams.py`):
+  check them especially carefully.
+  `content/en/passport.js` → `lesions[].fig`, sources in `SOURCES.md` → Pictures
+- [ ] **"How a typical heart works"** explainer (three short paragraphs above the list).
+  `content/en/passport.js` → `conditions.normal`
 - [ ] **Device list** and wallet card contents (what an emergency clinician needs to see).
 
 ## Sources

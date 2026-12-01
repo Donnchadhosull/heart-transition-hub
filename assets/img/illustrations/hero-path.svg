@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" role="img">
+<title>A young person carrying their health folder along a path from a children's clinic to an adult clinic</title>
+<defs><clipPath id="frame"><rect width="600" height="300" rx="14"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="600" height="300" rx="14" fill="#e3f2f3"/>
+<circle cx="520" cy="60" r="70" fill="#cfe7e9"/><circle cx="70" cy="40" r="40" fill="#cfe7e9"/>
+<rect x="0" y="252" width="600" height="48" fill="#cfe7e9"/>
+<path d="M0 286 h600 v2 a14 14 0 0 1 -14 12 h-572 a14 14 0 0 1 -14 -12z" fill="#bcdfe2"/>
+<rect x="36" y="150" width="130" height="104" rx="6" fill="#ffffff"/>
+<path d="M28 156 L101 112 L174 156z" fill="#2a9aa3"/>
+<circle cx="101" cy="140" r="12" fill="#ffffff"/><path d="M101 147.6 C89.6 140.4 93.8 131.4 101 137.4 C108.2 131.4 112.4 140.4 101 147.6z" fill="#e0685a"/>
+<rect x="52" y="172" width="30" height="26" rx="4" fill="#cfe7e9"/>
+<rect x="120" y="172" width="30" height="26" rx="4" fill="#cfe7e9"/>
+<rect x="86" y="212" width="30" height="42" rx="4" fill="#0a6f78"/>
+<rect x="428" y="84" width="140" height="170" rx="6" fill="#123a63"/>
+<rect x="428" y="84" width="140" height="14" rx="6" fill="#0b2a4a"/>
+<rect x="444" y="110" width="26" height="18" rx="3" fill="#2f5d87"/>
+<rect x="486" y="110" width="26" height="18" rx="3" fill="#2f5d87"/>
+<rect x="528" y="110" width="26" height="18" rx="3" fill="#2f5d87"/>
+<rect x="444" y="140" width="26" height="18" rx="3" fill="#2f5d87"/>
+<rect x="486" y="140" width="26" height="18" rx="3" fill="#2f5d87"/>
+<rect x="528" y="140" width="26" height="18" rx="3" fill="#2f5d87"/>
+<rect x="444" y="170" width="26" height="18" rx="3" fill="#2f5d87"/>
+<rect x="486" y="170" width="26" height="18" rx="3" fill="#2f5d87"/>
+<rect x="528" y="170" width="26" height="18" rx="3" fill="#2f5d87"/>
+<rect x="444" y="200" width="26" height="18" rx="3" fill="#2f5d87"/>
+<rect x="486" y="200" width="26" height="18" rx="3" fill="#2f5d87"/>
+<rect x="528" y="200" width="26" height="18" rx="3" fill="#2f5d87"/>
+<rect x="478" y="214" width="40" height="40" rx="4" fill="#cfe7e9"/>
+<circle cx="498" cy="64" r="16" fill="#ffffff"/><path d="M498 73.8 C482.8 64.2 488.4 52.2 498 60.2 C507.6 52.2 513.2 64.2 498 73.8z" fill="#e0685a"/>
+<rect x="496" y="76" width="4" height="8" fill="#ffffff"/>
+<path d="M168 262 C 250 240, 340 284, 426 258" fill="none" stroke="#0a6f78" stroke-width="4" stroke-dasharray="2 14" stroke-linecap="round"/>
+<path d="M210 92 h50 l10 -22 l14 44 l12 -32 l8 10 h56" fill="none" stroke="#0a6f78" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+<path d="M372 101.9 C354.9 91.1 361.2 77.6 372 86.6 C382.8 77.6 389.1 91.1 372 101.9z" fill="#e0685a"/>
+<rect x="287.0" y="200.0" width="11.0" height="64.0" rx="5.0" fill="#123a63"/>
+<rect x="285.0" y="259.0" width="17.0" height="8.0" rx="4.0" fill="#0b2a4a"/>
+<rect x="303.0" y="200.0" width="11.0" height="64.0" rx="5.0" fill="#123a63"/>
+<rect x="301.0" y="259.0" width="17.0" height="8.0" rx="4.0" fill="#0b2a4a"/>
+<path d="M276.0 150.0 q0 -12.0 12.0 -12.0 h24.0 q12.0 0 12.0 12.0 v62.0 h-48.0z" fill="#0a6f78"/>
+<path d="M273.0 144.0 v30.0 q0 8.0 10.0 8.0" fill="none" stroke="#0a6f78" stroke-width="10.0" stroke-linecap="round"/>
+<path d="M327.0 144.0 v30.0 q0 8.0 -10.0 8.0" fill="none" stroke="#0a6f78" stroke-width="10.0" stroke-linecap="round"/>
+<rect x="295.0" y="128.0" width="10.0" height="12.0" fill="#b97a56"/>
+<circle cx="300" cy="116.0" r="18.0" fill="#b97a56"/>
+<circle cx="288.0" cy="106.0" r="8.0" fill="#2b1d16"/>
+<circle cx="296.0" cy="100.0" r="8.0" fill="#2b1d16"/>
+<circle cx="306.0" cy="101.0" r="8.0" fill="#2b1d16"/>
+<circle cx="313.0" cy="108.0" r="8.0" fill="#2b1d16"/>
+<circle cx="285.0" cy="116.0" r="8.0" fill="#2b1d16"/>
+<circle cx="315.0" cy="117.0" r="8.0" fill="#2b1d16"/>
+<circle cx="297.0" cy="117.0" r="1.8" fill="#0b2a4a"/><circle cx="309.0" cy="117.0" r="1.8" fill="#0b2a4a"/>
+<path d="M298.0 124.0 q5.0 5.0 10.0 0" fill="none" stroke="#0b2a4a" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="283.0" y="160.0" width="34.0" height="26.0" rx="3.0" fill="#ffffff" stroke="#0a6f78" stroke-width="2.0"/>
+<path d="M300 180.7 C286.7 172.3 291.6 161.8 300 168.8 C308.4 161.8 313.3 172.3 300 180.7z" fill="#e0685a"/>
+</g>
+</svg>

@@ -103,7 +103,8 @@ rebuilds the live site within a minute or two.
 
 Code and original text: MIT (see [LICENSE](LICENSE)). The PHQ-9 and GAD-7 were developed by
 Drs. Robert L. Spitzer, Janet B.W. Williams, Kurt Kroenke and colleagues with an educational
-grant from Pfizer Inc. and may be reproduced without permission. The wording of the PHQ-9,
+grant from Pfizer Inc. and may be reproduced without permission. The PHQ-A is in the public domain
+(as stated on the American Psychiatric Association's adapted PHQ-A). The wording of the PHQ-9,
 PHQ-A and GAD-7 must not be changed.
 
 This is an educational website. It is not medical advice, it is not a medical device, and

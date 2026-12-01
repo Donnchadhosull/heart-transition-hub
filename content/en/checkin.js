@@ -23,6 +23,7 @@ HTH.content.en.checkin = {
       Developed by Drs. Robert L. Spitzer, Janet B.W. Williams, Kurt Kroenke and colleagues,
       with an educational grant from Pfizer Inc. No permission required to reproduce,
       translate, display or distribute. Source: phqscreeners.com
+      Wording checked word for word against PHQ-9_English.pdf from phqscreeners.com on 30 November 2026.
     */
     phq9: {
       id: "phq9",
@@ -62,7 +63,10 @@ HTH.content.en.checkin = {
       PHQ-A (PHQ-9 modified for Adolescents), ages 11 to 17.
       Johnson JG, Harris ES, Spitzer RL, Williams JBW. J Adolesc Health. 2002;30(3):196-204.
       Wording below is taken word for word from the copy published by the U.S. National
-      Institute of Mental Health (ASQ Toolkit). Note the question order differs from the PHQ-9.
+      Institute of Mental Health (ASQ Toolkit), re-checked on 30 November 2026. Note the question
+      order differs from the PHQ-9.
+      Permission: the American Psychiatric Association's adapted PHQ-A states that the PHQ-A "is in
+      the public domain and can be used without permission".
 
       Left out on purpose, pending clinical review (see CLINICAL_REVIEW.md):
         - question 10 on that form (felt depressed or sad most days in the past year), which is not scored
@@ -110,6 +114,7 @@ HTH.content.en.checkin = {
       translate, display or distribute. Source: phqscreeners.com
       It has no self-harm question, so "selfHarmItem" is null.
       Score ranges (5 / 10 / 15) are from the 2006 paper.
+      Wording checked word for word against GAD-7_English.pdf from phqscreeners.com on 30 November 2026.
     */
     gad7: {
       id: "gad7",
@@ -129,18 +134,15 @@ HTH.content.en.checkin = {
         { value: 3, label: "Nearly every day" }
       ],
       items: [
-        "Feeling nervous, anxious, or on edge",
+        "Feeling nervous, anxious or on edge",
         "Not being able to stop or control worrying",
         "Worrying too much about different things",
         "Trouble relaxing",
-        "Being so restless that it's hard to sit still",
+        "Being so restless that it is hard to sit still",
         "Becoming easily annoyed or irritable",
         "Feeling afraid as if something awful might happen"
       ],
-      difficulty: {
-        question: "If you checked off any problems, how difficult have these problems made it for you to do your work, take care of things at home, or get along with other people?",
-        options: ["Not difficult at all", "Somewhat difficult", "Very difficult", "Extremely difficult"]
-      },
+      /* No "difficulty" question: the official GAD-7 form at phqscreeners.com does not have one. */
       bands: [
         { min: 0, label: "Minimal", text: "Your answers suggest little or no worry or anxiety right now. If that does not match how you feel, trust yourself and talk to your team anyway." },
         { min: 5, label: "Mild", text: "Your answers suggest some worry or anxiety. This is common when you live with a heart condition, and it is worth bringing up at your next visit." },

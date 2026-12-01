@@ -68,6 +68,12 @@
     el.className = 'page wide';
     return el;
   }
+  /* A picture with its credit line. fig = { src, alt, credit }. Images are local files only (see the CSP in index.html). */
+  function figure(fig, cls) {
+    return h('figure', { class: 'fig' + (cls ? ' ' + cls : '') },
+      h('img', { src: fig.src, alt: fig.alt, loading: 'lazy', decoding: 'async' }),
+      fig.credit ? h('figcaption', {}, fig.credit) : null);
+  }
   function card() {
     var el = h('section', { class: 'card' });
     for (var i = 0; i < arguments.length; i++) add(el, arguments[i]);
@@ -201,6 +207,7 @@
           p(t(u + 'lead'), 'lead'),
           h('div', { class: 'actions' }, linkBtn(t(u + 'ctaPatient'), 'patients'), linkBtn(t(u + 'ctaPro'), 'pro', 'outline'))),
         h('aside', { class: 'hero-panel' },
+          h('img', { class: 'hero-photo', src: t(u + 'photo'), alt: t(u + 'photoAlt') }),
           h('h2', {}, t(u + 'glanceTitle')),
           h('ol', { class: 'stages' }, ['a', 'b', 'c', 'd'].map(function (k) {
             return h('li', {}, h('span', { class: 'stage-age' }, bands[k].label), h('span', { class: 'stage-name' }, bands[k].title));
@@ -218,7 +225,9 @@
   }
   function viewPatients() {
     var u = 'ui.patients.';
-    return widePage(t(u + 'title'), p(t(u + 'lead'), 'lead'), patientGrid(),
+    return widePage(t(u + 'title'), p(t(u + 'lead'), 'lead'),
+      h('img', { class: 'banner-photo', src: t(u + 'photo'), alt: t(u + 'photoAlt'), loading: 'lazy' }),
+      patientGrid(),
       h('h2', { class: 'section-title' }, t(u + 'toolsTitle')), p(t(u + 'toolsLead'), 'block-lead'), toolGrid(), privacyNote());
   }
   function viewTools() {
@@ -248,8 +257,13 @@
   function viewHeart() {
     var c = HTH.get('passport'), x = c.conditions;
     return page(x.title, p(x.lead, 'lead'),
+      h('section', { class: 'heart-normal' },
+        figure(x.normalFig, 'tall'),
+        h('div', {}, h('h2', {}, x.normalTitle), x.normal.map(function (s) { return p(s); }))),
+      h('h2', { class: 'section-title' }, x.listTitle), p(x.picturesNote, 'hint'),
       h('div', { class: 'accordion' }, c.lesions.filter(function (l) { return l.id !== 'unsure'; }).map(function (l) {
-        return h('details', {}, h('summary', {}, l.name), p(l.explain));
+        return h('details', {}, h('summary', {}, l.name),
+          h('div', { class: 'lesion-body' + (l.fig ? ' has-fig' : '') }, p(l.explain), l.fig ? figure(l.fig) : null));
       })),
       p(c.lifelong, 'callout'), p(x.note, 'hint'),
       card(h('h2', {}, x.askTitle), askList(x.ask)),
@@ -469,7 +483,7 @@
     function advance() {
       if (ci.i < q.items.length - 1) { ci.i++; ci.step = 'q'; return render(); }
       var any = ci.answers.some(function (a) { return a > 0; });
-      if (any) { ci.step = 'difficulty'; return render(); }
+      if (any && q.difficulty) { ci.step = 'difficulty'; return render(); }  /* the GAD-7 form has no difficulty question */
       finish();
     }
     function finish() {
@@ -756,7 +770,8 @@
       h('h2', { id: 'sources' }, t(u + 'sourcesTitle')), p(t(u + 'sourcesNote'), 'hint'),
       h('ul', { class: 'sources' }, HTH.get('sources').map(function (s) {
         return h('li', {}, h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, s.title), h('span', { class: 'muted' }, s.by));
-      })));
+      })),
+      h('h2', { id: 'pictures' }, t(u + 'picturesTitle')), bullets(HTH.get('ui.about.pictures')));
   }
   function viewHelp() { return page(t('ui.help.title'), crisisPanel(true)); }
 

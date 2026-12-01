@@ -77,3 +77,26 @@ These are places to read more. The text of that section was **not** checked agai
   needs checking against the 2025 ACHD guideline.
 - **Social Security (SSI at 18):** ssa.gov refused automated requests, so no link was added.
 - ACC transition resources were not located.
+
+## Pictures
+
+All pictures are stored in `assets/img/` and served from this site, so the page still makes
+no outside requests. Each picture's credit appears under it and on the About page.
+
+| File | Source | Licence |
+|---|---|---|
+| `hearts/normal.jpg` (cropped from the CDC HLHS comparison) | [Wikimedia Commons: HPLH web.jpg](https://commons.wikimedia.org/wiki/File:HPLH_web.jpg), U.S. CDC | Public domain (CC0) |
+| `hearts/asd.jpg` | [Asd-web.jpg](https://commons.wikimedia.org/wiki/File:Asd-web.jpg), U.S. CDC | Public domain (CC0) |
+| `hearts/avsd.jpg` | [Avsd-with-normal.jpg](https://commons.wikimedia.org/wiki/File:Avsd-with-normal.jpg), U.S. CDC | Public domain (CC0) |
+| `hearts/tof.jpg` | [Teralogy web.jpg](https://commons.wikimedia.org/wiki/File:Teralogy_web.jpg), U.S. CDC | Public domain (CC0) |
+| `hearts/coa.jpg` | [Coarctationlayoutv2-575px.jpg](https://commons.wikimedia.org/wiki/File:Coarctationlayoutv2-575px.jpg), U.S. CDC | Public domain (CC0) |
+| `hearts/tga.jpg` | [D-tga-575px.jpg](https://commons.wikimedia.org/wiki/File:D-tga-575px.jpg), U.S. CDC | Public domain (CC0) |
+| `hearts/sv.jpg` | [Hlhs-web.jpg](https://commons.wikimedia.org/wiki/File:Hlhs-web.jpg), U.S. CDC | Public domain (CC0) |
+| `hearts/vsd.jpg` | [Ventricular septal defect.svg](https://commons.wikimedia.org/wiki/File:Ventricular_septal_defect.svg), Mariana Ruiz | Public domain |
+| `hearts/ps.jpg` | [Pulmonary valve stenosis.svg](https://commons.wikimedia.org/wiki/File:Pulmonary_valve_stenosis.svg), Mariana Ruiz | Public domain |
+| `hearts/pda.jpg` | [Patent ductus arteriosus.svg](https://commons.wikimedia.org/wiki/File:Patent_ductus_arteriosus.svg), BrownCow | Public domain |
+| `hearts/ebstein.svg`, `hearts/bav.svg` | Drawn for this site; regenerate with `python tools/make_heart_diagrams.py assets/img/hearts` | MIT, with the rest of the site |
+| `illustrations/hero-path.svg`, `illustrations/banner-team.svg` | Drawn for this site; regenerate with `python tools/make_illustrations.py assets/img/illustrations` | MIT, with the rest of the site |
+
+Every picture is either public domain or drawn for this site. None needs permission. The
+public-domain ones are still credited under each picture and on the About page.

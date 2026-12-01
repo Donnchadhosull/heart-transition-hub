@@ -56,20 +56,41 @@ HTH.content.en.passport = {
       "What should I watch for as I get older?",
       "How often do I need a heart check-up?"
     ],
-    passport: "Save my condition in my Heart Passport"
+    passport: "Save my condition in my Heart Passport",
+    /* NEEDS CLINICAL REVIEW: the "typical heart" explainer and every picture below. */
+    normalTitle: "How a typical heart works",
+    normal: [
+      "A heart has four rooms, called chambers. The two top chambers (atria) collect blood. The two bottom chambers (ventricles) pump it out.",
+      "The right side, shown in blue, pumps blood to the lungs to pick up oxygen. The left side, shown in red, pumps that oxygen-rich blood out to the rest of the body.",
+      "A wall (the septum) keeps the two sides apart, and four valves act like one-way doors. Compare the pictures below with this one to see what is different in each condition."
+    ],
+    normalFig: { src: "assets/img/hearts/normal.jpg", alt: "Drawing of a typical heart with its four chambers, valves and main blood vessels labeled. Blood on the right side is blue and on the left side is red.", credit: "Illustration: U.S. Centers for Disease Control and Prevention (public domain)." },
+    listTitle: "Conditions, with pictures",
+    picturesNote:"Pictures are simplified drawings. Your own heart, and any repair you have had, may look different."
   },
   lesions: [
-    { id: "asd", name: "Atrial septal defect (ASD)", explain: "A hole in the wall between the two top chambers of the heart. Some close on their own. Others are closed with a small device or with surgery." },
-    { id: "vsd", name: "Ventricular septal defect (VSD)", explain: "A hole in the wall between the two bottom chambers of the heart. Small ones may close on their own. Larger ones are closed with surgery." },
-    { id: "avsd", name: "Atrioventricular septal defect (AV canal)", explain: "A hole in the center of the heart, along with valves that did not form in the usual way. It is repaired with surgery, and the valves are checked over time because they can leak." },
-    { id: "pda", name: "Patent ductus arteriosus (PDA)", explain: "A blood vessel near the heart that should close soon after birth stayed open. It can be closed with a small device or with surgery." },
-    { id: "tof", name: "Tetralogy of Fallot", explain: "A group of heart problems that happen together. The main ones are a hole between the bottom chambers and a narrow path to the lungs. Most people have surgery as a baby, and many need a valve procedure later in life." },
-    { id: "coa", name: "Coarctation of the aorta", explain: "A narrow spot in the aorta, the large blood vessel that carries blood to your body. After it is fixed, your team keeps checking your blood pressure and the repaired area." },
-    { id: "tga", name: "Transposition of the great arteries (TGA)", explain: "The two large blood vessels leaving the heart are switched. It is fixed with surgery early in life. The kind of surgery you had matters for your care, so it is good to know which one it was (for example arterial switch, Mustard, or Senning)." },
-    { id: "sv", name: "Single ventricle (for example after a Fontan)", explain: "Only one of the two bottom chambers works well as a pump. Many people have a series of surgeries that ends with the Fontan. People with a Fontan need regular checks of the heart and of other organs, such as the liver." },
-    { id: "bav", name: "Bicuspid aortic valve or aortic valve disease", explain: "The aortic valve usually has three flaps. A bicuspid valve has two. Over time the valve can become narrow or leaky, and the aorta can widen, so both are checked regularly." },
-    { id: "ps", name: "Pulmonary valve stenosis", explain: "The valve between the heart and the lungs is narrow, so the heart works harder to push blood through. It can be opened with a balloon or with surgery." },
-    { id: "ebstein", name: "Ebstein anomaly", explain: "The valve on the right side of the heart (the tricuspid valve) sits lower than usual and can leak. Some people need medicine or surgery, and some have heart rhythm problems." },
+    { id: "asd", name: "Atrial septal defect (ASD)", explain: "A hole in the wall between the two top chambers of the heart. Some close on their own. Others are closed with a small device or with surgery.",
+      fig: { src: "assets/img/hearts/asd.jpg", alt: "Drawing of a heart with a hole in the wall between the two top chambers. An arrow shows blood crossing from the left top chamber to the right.", credit: "Illustration: U.S. Centers for Disease Control and Prevention (public domain)." } },
+    { id: "vsd", name: "Ventricular septal defect (VSD)", explain: "A hole in the wall between the two bottom chambers of the heart. Small ones may close on their own. Larger ones are closed with surgery.",
+      fig: { src: "assets/img/hearts/vsd.jpg", alt: "Two drawings side by side: a typical heart, and a heart with a hole in the wall between the two bottom chambers, circled.", credit: "Illustration: Mariana Ruiz (public domain), via Wikimedia Commons." } },
+    { id: "avsd", name: "Atrioventricular septal defect (AV canal)", explain: "A hole in the center of the heart, along with valves that did not form in the usual way. It is repaired with surgery, and the valves are checked over time because they can leak.",
+      fig: { src: "assets/img/hearts/avsd.jpg", alt: "Two drawings side by side: a typical heart, and a heart with a hole in its center and one shared valve in place of two.", credit: "Illustration: U.S. Centers for Disease Control and Prevention (public domain)." } },
+    { id: "pda", name: "Patent ductus arteriosus (PDA)", explain: "A blood vessel near the heart that should close soon after birth stayed open. It can be closed with a small device or with surgery.",
+      fig: { src: "assets/img/hearts/pda.jpg", alt: "Drawing of a heart with the open blood vessel between the aorta and the lung artery circled.", credit: "Illustration: BrownCow (public domain), via Wikimedia Commons." } },
+    { id: "tof", name: "Tetralogy of Fallot", explain: "A group of heart problems that happen together. The main ones are a hole between the bottom chambers and a narrow path to the lungs. Most people have surgery as a baby, and many need a valve procedure later in life.",
+      fig: { src: "assets/img/hearts/tof.jpg", alt: "Drawing of a heart with tetralogy of Fallot. Numbers mark the hole between the bottom chambers, the narrow path to the lungs, the shifted aorta, and the thick right pumping chamber.", credit: "Key: 1 hole between the bottom chambers; 2 narrow path to the lungs; 3 aorta sitting over the hole; 4 thick right pumping chamber. Illustration: U.S. Centers for Disease Control and Prevention (public domain)." } },
+    { id: "coa", name: "Coarctation of the aorta", explain: "A narrow spot in the aorta, the large blood vessel that carries blood to your body. After it is fixed, your team keeps checking your blood pressure and the repaired area.",
+      fig: { src: "assets/img/hearts/coa.jpg", alt: "Drawing of a heart with a close-up of a narrow spot in the aorta. A dashed line shows where the wall of the aorta would usually be.", credit: "Illustration: U.S. Centers for Disease Control and Prevention (public domain)." } },
+    { id: "tga", name: "Transposition of the great arteries (TGA)", explain: "The two large blood vessels leaving the heart are switched. It is fixed with surgery early in life. The kind of surgery you had matters for your care, so it is good to know which one it was (for example arterial switch, Mustard, or Senning).",
+      fig: { src: "assets/img/hearts/tga.jpg", alt: "Drawing of a heart where the aorta comes from the right pumping chamber and the lung artery comes from the left, the reverse of usual.", credit: "Illustration: U.S. Centers for Disease Control and Prevention (public domain)." } },
+    { id: "sv", name: "Single ventricle (for example after a Fontan)", explain: "Only one of the two bottom chambers works well as a pump. Many people have a series of surgeries that ends with the Fontan. People with a Fontan need regular checks of the heart and of other organs, such as the liver.",
+      fig: { src: "assets/img/hearts/sv.jpg", alt: "Drawing of a heart with hypoplastic left heart syndrome, one kind of single ventricle heart. The left pumping chamber is very small.", credit: "Illustration: U.S. Centers for Disease Control and Prevention (public domain). One example of a single ventricle heart: hypoplastic left heart syndrome, before surgery." } },
+    { id: "bav", name: "Bicuspid aortic valve or aortic valve disease", explain: "The aortic valve usually has three flaps. A bicuspid valve has two. Over time the valve can become narrow or leaky, and the aorta can widen, so both are checked regularly.",
+      fig: { src: "assets/img/hearts/bav.svg", alt: "Two valves seen from above: a typical aortic valve with three flaps, and a bicuspid aortic valve with two flaps.", credit: "Simplified drawing made for this site." } },
+    { id: "ps", name: "Pulmonary valve stenosis", explain: "The valve between the heart and the lungs is narrow, so the heart works harder to push blood through. It can be opened with a balloon or with surgery.",
+      fig: { src: "assets/img/hearts/ps.jpg", alt: "Two drawings side by side: a typical heart, and a heart with a narrow pulmonary valve, circled.", credit: "Illustration: Mariana Ruiz (public domain), via Wikimedia Commons." } },
+    { id: "ebstein", name: "Ebstein anomaly", explain: "The valve on the right side of the heart (the tricuspid valve) sits lower than usual and can leak. Some people need medicine or surgery, and some have heart rhythm problems.",
+      fig: { src: "assets/img/hearts/ebstein.svg", alt: "Two simplified hearts side by side. In the heart with Ebstein anomaly, the tricuspid valve sits lower than usual, the right top chamber is larger, the right pumping chamber is smaller, and an arrow shows blood leaking back through the valve.", credit: "Simplified drawing made for this site." } },
     { id: "unsure", name: "I am not sure", explain: "That is OK, and it is common. Ask your heart doctor to write the name down for you at your next visit. Knowing the name is one of the most useful things you can do." }
   ],
   devices: [

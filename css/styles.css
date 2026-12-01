@@ -120,6 +120,8 @@ main { padding: 26px 0 64px; min-height: 55vh; }
 .hero .lead { max-width: 34em; }
 .hero-panel { background: var(--navy); color: #e6eef6; border-radius: 14px; padding: 26px 26px 20px; }
 .hero-panel h2 { color: #fff; font-size: 1.1rem; margin: 0 0 14px; }
+.hero-photo { display: block; width: 100%; height: auto; border-radius: 10px; margin: 0 0 20px; }
+.banner-photo { display: block; width: 100%; height: auto; border-radius: 14px; margin: 0 0 28px; }
 .stages { list-style: none; margin: 0 0 14px; padding: 0; counter-reset: s; }
 .stages li { display: grid; grid-template-columns: 34px 1fr; column-gap: 12px; padding: 11px 0; border-top: 1px solid rgba(255, 255, 255, 0.16); counter-increment: s; }
 .stages li::before { content: counter(s); grid-row: span 2; align-self: center; width: 30px; height: 30px; border-radius: 50%; background: var(--teal); color: #fff; font-weight: 700; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; }
@@ -245,6 +247,17 @@ progress::-moz-progress-bar { background: var(--teal); }
 .accordion summary:hover { background: var(--bg-alt); }
 .accordion details[open] summary { background: var(--teal-soft); }
 .accordion details p { margin: 0; padding: 14px 18px 18px; }
+/* Heart diagrams */
+.fig { margin: 0; }
+.fig img { display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--line); border-radius: 8px; }
+.fig figcaption { font-size: 0.82rem; color: var(--muted); margin-top: 6px; line-height: 1.4; }
+.heart-normal { display: grid; grid-template-columns: minmax(0, 260px) 1fr; gap: 26px; align-items: start; margin: 8px 0 10px; padding: 20px; background: var(--bg-alt); border-radius: var(--radius); }
+.heart-normal h2 { margin-top: 0; }
+.lesion-body.has-fig { padding: 0 18px 18px; }
+.lesion-body.has-fig p { padding: 14px 0 14px; }
+.lesion-body .fig { max-width: 440px; }
+@media (max-width: 640px) { .heart-normal { grid-template-columns: 1fr; } .heart-normal .fig { max-width: 300px; } }
+@media print { .fig { break-inside: avoid; } .accordion details:not([open]) .fig { display: none; } }
 
 .qr-box { display: flex; flex-wrap: wrap; gap: 26px; align-items: center; padding: 24px; margin: 20px 0; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
 .qr-box img { border: 1px solid var(--line); border-radius: 8px; }

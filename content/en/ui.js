@@ -67,6 +67,8 @@ HTH.content.en.ui = {
     ctaPro: "I am on the care team",
     glanceTitle: "The path to adult care",
     glanceLink: "See what to expect at each age",
+    photo: "assets/img/illustrations/hero-path.svg",
+    photoAlt: "Illustration: a young person carrying their health folder along a path from a children's clinic to an adult clinic.",
     patientsTitle: "For patients and families",
     patientsLead: "Read as much or as little as you like. There is nothing to sign up for.",
     proTitle: "For the care team",
@@ -81,7 +83,9 @@ HTH.content.en.ui = {
     title: "For patients and families",
     lead: "Most people born with a heart condition need heart care for life. Around your late teens, that care moves from a children's heart team to an adult one. These pages explain what to expect and how to get ready.",
     toolsTitle: "Optional tools",
-    toolsLead: "Get organized for your visits. What you type stays on your device."
+    toolsLead: "Get organized for your visits. What you type stays on your device.",
+    photo: "assets/img/illustrations/banner-team.svg",
+    photoAlt: "Illustration: a young person and a parent asking questions while a clinician explains a heart diagram."
   },
 
   tools: {
@@ -199,6 +203,14 @@ HTH.content.en.ui = {
     ],
     sourcesTitle: "Sources",
     sourcesNote: "The information here is based on these sources and written in plain language. Your own team's advice always comes first.",
+    picturesTitle: "Pictures",
+    pictures: [
+      "Heart drawings of the typical heart, ASD, AVSD, tetralogy of Fallot, coarctation, transposition and hypoplastic left heart syndrome: U.S. Centers for Disease Control and Prevention (public domain).",
+      "Ventricular septal defect and pulmonary valve stenosis: Mariana Ruiz (public domain), via Wikimedia Commons.",
+      "Patent ductus arteriosus: BrownCow (public domain), via Wikimedia Commons.",
+      "Ebstein anomaly and bicuspid aortic valve: simplified drawings made for this site.",
+      "Illustrations of people: drawn for this site."
+    ],
     eraseTitle: "Erase my data",
     eraseText: "This deletes everything you typed into this website on this device."
   },
